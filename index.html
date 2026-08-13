@@ -1,0 +1,1723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rohit Construction - Premier Real Estate & General Contractor in Bhubaneswar, Odisha. Quality, Precision, Engineering & Architecture. Contact +91 9348672445.">
+    <meta name="keywords" content="Construction Company Bhubaneswar, Real Estate Odisha, General Contractor Rasulgarh, Building Builders Bhubaneswar">
+    <title>Rohit Construction | Premier Real Estate & General Contractor</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Structured Data / Local SEO Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "GeneralContractor",
+      "name": "Rohit Construction",
+      "image": "https://images.unsplash.com/photo-1541888946425-d0fbb186a5b3?auto=format&fit=crop&w=1200&q=80",
+      "telephone": "+919348672445",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "195, Road No. 8, Lane No. 10, Jagannath Nagar, Rasulgarh",
+        "addressLocality": "Bhubaneswar",
+        "addressRegion": "Odisha",
+        "postalCode": "751025",
+        "addressCountry": "IN"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "46"
+      },
+      "priceRange": "₹₹₹"
+    }
+    </script>
+
+    <style>
+        /* ==========================================================================
+           1. DESIGN SYSTEM & CSS VARIABLES
+           ========================================================================== */
+        :root {
+            --bg-dark: #111315;
+            --bg-card: #1C1F22;
+            --bg-card-hover: #24282D;
+            --primary-orange: #E87524;
+            --accent-gold: #C99A4A;
+            --text-light: #F5F5F7;
+            --text-muted: #9A9FA5;
+            --border-color: rgba(255, 255, 255, 0.08);
+            --border-orange: rgba(232, 117, 36, 0.3);
+            
+            --font-heading: 'Syne', sans-serif;
+            --font-body: 'Plus Jakarta Sans', sans-serif;
+            
+            --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            font-family: var(--font-body);
+            line-height: 1.6;
+            overflow-x: hidden;
+            width: 100%;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body.menu-open {
+            overflow: hidden;
+            touch-action: none;
+        }
+
+        /* Architectural Grid Overlay */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+            background-size: 60px 60px;
+            pointer-events: none;
+            z-index: 999;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            line-height: 1.15;
+            color: #FFFFFF;
+            letter-spacing: -0.02em;
+            word-wrap: break-word;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s var(--transition-smooth);
+        }
+
+        ul { list-style: none; }
+
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+            scroll-margin-top: 80px;
+        }
+
+        .section-header {
+            margin-bottom: 60px;
+        }
+
+        .tagline {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--primary-orange);
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        .tagline::before {
+            content: "";
+            width: 12px;
+            height: 2px;
+            background-color: var(--primary-orange);
+        }
+
+        .section-title {
+            font-size: clamp(1.8rem, 4vw, 2.75rem);
+            max-width: 700px;
+        }
+
+        /* Buttons & Badges */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 16px 32px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+            border-radius: 2px;
+            cursor: pointer;
+            transition: all 0.3s var(--transition-smooth);
+            border: none;
+            position: relative;
+            overflow: hidden;
+            min-height: 48px;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-orange);
+            color: #FFFFFF;
+        }
+
+        .btn-primary:hover {
+            background-color: #d66415;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(232, 117, 36, 0.3);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--text-light);
+            border: 1px solid var(--border-color);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--primary-orange);
+            color: var(--primary-orange);
+            transform: translateY(-2px);
+        }
+
+        /* Glassmorphism Cards */
+        .glass-card {
+            background: rgba(28, 31, 34, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+        }
+
+        /* ==========================================================================
+           2. HEADER & NAVIGATION
+           ========================================================================== */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 20px 0;
+            transition: all 0.4s var(--transition-smooth);
+        }
+
+        header.scrolled {
+            background-color: rgba(17, 19, 21, 0.95);
+            backdrop-filter: blur(15px);
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-color);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .brand-logo svg {
+            width: 44px;
+            height: 44px;
+            flex-shrink: 0;
+            filter: drop-shadow(0 2px 8px rgba(232, 117, 36, 0.3));
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1;
+        }
+
+        .brand-title {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: #FFFFFF;
+            text-transform: uppercase;
+        }
+
+        .brand-subtitle {
+            font-size: 0.62rem;
+            font-weight: 600;
+            letter-spacing: 2.5px;
+            color: var(--primary-orange);
+            text-transform: uppercase;
+            margin-top: 3px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .mobile-drawer-cta {
+            display: none;
+        }
+
+        .nav-link {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            letter-spacing: 0.3px;
+            position: relative;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: var(--text-light);
+        }
+
+        .nav-link::after {
+            content: "";
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0%;
+            height: 2px;
+            background-color: var(--primary-orange);
+            transition: width 0.3s var(--transition-smooth);
+        }
+
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .phone-link {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-light);
+        }
+
+        .phone-link i {
+            color: var(--primary-orange);
+        }
+
+        .mobile-toggle {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text-light);
+            z-index: 1001;
+            padding: 8px;
+        }
+
+        .nav-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(5px);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+            z-index: 998;
+        }
+
+        .nav-overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        /* ==========================================================================
+           3. HERO SECTION
+           ========================================================================== */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 140px;
+            padding-bottom: 60px;
+            scroll-margin-top: 0px;
+            background: linear-gradient(180deg, rgba(17, 19, 21, 0.4) 0%, var(--bg-dark) 100%),
+                        url('https://images.unsplash.com/photo-1541888946425-d0fbb186a5b3?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 20% 50%, rgba(17, 19, 21, 0.85) 0%, rgba(17, 19, 21, 0.95) 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+        }
+
+        .hero-rating-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-color);
+            padding: 8px 16px;
+            border-radius: 40px;
+            margin-bottom: 24px;
+            max-width: 100%;
+            flex-wrap: wrap;
+        }
+
+        .stars {
+            color: #FFC107;
+            font-size: 0.85rem;
+            display: flex;
+            gap: 2px;
+        }
+
+        .rating-text {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--text-light);
+        }
+
+        .hero-title {
+            font-size: clamp(2.2rem, 6vw, 4rem);
+            line-height: 1.1;
+            margin-bottom: 24px;
+        }
+
+        .hero-title span {
+            color: var(--primary-orange);
+            position: relative;
+            display: inline-block;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 2.5vw, 1.2rem);
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            max-width: 620px;
+            font-weight: 400;
+        }
+
+        .hero-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        /* ==========================================================================
+           4. STATS SECTION
+           ========================================================================== */
+        .stats-section {
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+            background-color: var(--bg-card);
+            position: relative;
+            z-index: 2;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            padding: 40px 0;
+        }
+
+        .stat-card {
+            border-right: 1px solid var(--border-color);
+            padding-right: 30px;
+        }
+
+        .stat-card:last-child {
+            border-right: none;
+            padding-right: 0;
+        }
+
+        .stat-number {
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 5vw, 3rem);
+            font-weight: 800;
+            color: var(--text-light);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .stat-number span {
+            color: var(--primary-orange);
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-top: 4px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* ==========================================================================
+           5. SERVICES SECTION
+           ========================================================================== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .service-card {
+            padding: 35px 30px;
+            transition: all 0.4s var(--transition-smooth);
+            position: relative;
+            top: 0;
+            scroll-margin-top: 100px;
+        }
+
+        .service-card:hover {
+            top: -8px;
+            border-color: var(--border-orange);
+            background-color: var(--bg-card-hover);
+        }
+
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(232, 117, 36, 0.1);
+            border: 1px solid var(--border-orange);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-orange);
+            font-size: 1.5rem;
+            margin-bottom: 28px;
+            border-radius: 2px;
+        }
+
+        .service-title {
+            font-size: 1.35rem;
+            margin-bottom: 16px;
+        }
+
+        .service-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 24px;
+        }
+
+        .service-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--primary-orange);
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+        }
+
+        .service-link i {
+            transition: transform 0.3s var(--transition-smooth);
+        }
+
+        .service-card:hover .service-link i {
+            transform: translateX(6px);
+        }
+
+        /* ==========================================================================
+           6. PORTFOLIO / PROJECTS TABS
+           ========================================================================== */
+        .portfolio-tabs {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 40px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 16px;
+        }
+
+        .tab-btn {
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            font-weight: 600;
+            padding: 8px 16px;
+            cursor: pointer;
+            transition: all 0.3s var(--transition-smooth);
+            position: relative;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .tab-btn.active, .tab-btn:hover {
+            color: var(--primary-orange);
+        }
+
+        .tab-btn.active::after {
+            content: "";
+            position: absolute;
+            bottom: -17px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: var(--primary-orange);
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .project-card {
+            position: relative;
+            border-radius: 4px;
+            overflow: hidden;
+            height: 380px;
+            cursor: pointer;
+        }
+
+        .project-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s var(--transition-smooth);
+        }
+
+        .project-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(17, 19, 21, 0) 0%, rgba(17, 19, 21, 0.9) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 30px;
+            transition: all 0.4s var(--transition-smooth);
+        }
+
+        .project-category {
+            font-size: 0.75rem;
+            color: var(--primary-orange);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .project-title {
+            font-size: 1.35rem;
+            margin-bottom: 8px;
+        }
+
+        .project-location {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .project-card:hover .project-img {
+            transform: scale(1.08);
+        }
+
+        /* ==========================================================================
+           7. COST CALCULATOR
+           ========================================================================== */
+        .calculator-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            background: var(--bg-card);
+            padding: 50px;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+        }
+
+        .calc-form {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .form-group label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-muted);
+        }
+
+        .form-control, select {
+            background-color: var(--bg-dark);
+            border: 1px solid var(--border-color);
+            padding: 14px 18px;
+            color: var(--text-light);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            border-radius: 2px;
+            outline: none;
+            transition: border-color 0.3s var(--transition-smooth);
+            width: 100%;
+        }
+
+        .form-control:focus, select:focus {
+            border-color: var(--primary-orange);
+        }
+
+        .calc-result-box {
+            background: var(--bg-dark);
+            border: 1px solid var(--border-orange);
+            padding: 40px 30px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-radius: 2px;
+        }
+
+        .calc-result-title {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .calc-result-price {
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 5vw, 3rem);
+            font-weight: 800;
+            color: var(--primary-orange);
+            margin-bottom: 12px;
+            word-break: break-all;
+        }
+
+        .calc-disclaimer {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        /* ==========================================================================
+           8. REVIEWS / TESTIMONIALS
+           ========================================================================== */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .review-card {
+            padding: 32px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .review-stars {
+            color: #FFC107;
+            font-size: 0.85rem;
+            margin-bottom: 16px;
+            display: flex;
+            gap: 3px;
+        }
+
+        .review-text {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            line-height: 1.7;
+            margin-bottom: 24px;
+            font-style: italic;
+        }
+
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .author-avatar {
+            width: 44px;
+            height: 44px;
+            background-color: var(--primary-orange);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            color: #FFF;
+            flex-shrink: 0;
+        }
+
+        .author-info h4 {
+            font-size: 0.95rem;
+            margin-bottom: 2px;
+        }
+
+        .author-info p {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        /* ==========================================================================
+           9. CONTACT & MAP SECTION
+           ========================================================================== */
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-info-list {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            margin-top: 30px;
+        }
+
+        .contact-info-item {
+            display: flex;
+            gap: 20px;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(232, 117, 36, 0.1);
+            border: 1px solid var(--border-orange);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-orange);
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .contact-details h4 {
+            font-size: 1rem;
+            margin-bottom: 4px;
+        }
+
+        .contact-details p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 280px;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            overflow: hidden;
+            margin-top: 30px;
+        }
+
+        /* ==========================================================================
+           10. FOOTER
+           ========================================================================== */
+        footer {
+            background-color: #0A0B0C;
+            border-top: 1px solid var(--border-color);
+            padding: 80px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .footer-desc {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 20px;
+            max-width: 320px;
+        }
+
+        .footer-title {
+            font-size: 1.1rem;
+            margin-bottom: 24px;
+            position: relative;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .footer-links a {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-orange);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid var(--border-color);
+            padding-top: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        /* ==========================================================================
+           11. RESPONSIVE DESIGN & MOBILE FIXES
+           ========================================================================== */
+        @media (max-width: 1024px) {
+            .services-grid, .portfolio-grid, .reviews-grid { 
+                grid-template-columns: repeat(2, 1fr); 
+            }
+            .stats-grid { 
+                grid-template-columns: repeat(2, 1fr); 
+                gap: 30px; 
+            }
+            .stat-card { 
+                border-right: none; 
+                padding-right: 0;
+            }
+            .calculator-wrapper, .contact-wrapper { 
+                grid-template-columns: 1fr; 
+                gap: 40px;
+            }
+            .footer-grid { 
+                grid-template-columns: 1fr 1fr; 
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1.25rem;
+            }
+
+            .section-padding {
+                padding: 70px 0;
+            }
+
+            .mobile-toggle { 
+                display: block; 
+            }
+
+            .nav-cta { 
+                display: none; 
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 82%;
+                max-width: 320px;
+                height: 100vh;
+                background-color: var(--bg-card);
+                flex-direction: column;
+                justify-content: flex-start;
+                padding: 100px 30px 40px;
+                gap: 20px;
+                transition: right 0.4s var(--transition-smooth);
+                box-shadow: -10px 0 30px rgba(0,0,0,0.8);
+                z-index: 1000;
+                overflow-y: auto;
+            }
+
+            .nav-links.active {
+                right: 0;
+            }
+
+            .nav-link {
+                font-size: 1.1rem;
+                width: 100%;
+                padding: 6px 0;
+            }
+
+            .mobile-drawer-cta {
+                display: flex;
+                flex-direction: column;
+                gap: 16px;
+                width: 100%;
+                margin-top: 20px;
+                padding-top: 20px;
+                border-top: 1px solid var(--border-color);
+            }
+
+            .hero {
+                padding-top: 120px;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .hero-actions .btn {
+                width: 100%;
+            }
+
+            .services-grid, .portfolio-grid, .reviews-grid { 
+                grid-template-columns: 1fr; 
+            }
+
+            .stats-grid { 
+                grid-template-columns: repeat(2, 1fr); 
+                gap: 20px;
+            }
+
+            .stat-card {
+                padding-bottom: 15px;
+            }
+
+            .calculator-wrapper { 
+                padding: 30px 20px; 
+            }
+
+            .calc-result-price {
+                font-size: 2rem;
+            }
+
+            .portfolio-tabs { 
+                overflow-x: auto; 
+                white-space: nowrap;
+                -webkit-overflow-scrolling: touch;
+                padding-bottom: 12px;
+            }
+
+            .footer-grid { 
+                grid-template-columns: 1fr; 
+                gap: 30px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+                gap: 8px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .calc-result-box {
+                padding: 25px 15px;
+            }
+
+            .calc-result-price {
+                font-size: 1.6rem;
+            }
+
+            .project-card {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- HEADER / NAVIGATION -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#about" class="brand-logo">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="primaryGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#E87524" />
+                            <stop offset="100%" stop-color="#C99A4A" />
+                        </linearGradient>
+                        <linearGradient id="darkAcc" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#24282D" />
+                            <stop offset="100%" stop-color="#111315" />
+                        </linearGradient>
+                    </defs>
+                    <polygon points="50,5 90,27 90,73 50,95 10,73 10,27" stroke="url(#primaryGradient)" stroke-width="4" fill="url(#darkAcc)" />
+                    <path d="M50 20 L75 38 V78 L50 60 Z" fill="url(#primaryGradient)" />
+                    <path d="M50 20 L25 38 V78 L50 60 Z" fill="#E87524" opacity="0.8" />
+                    <path d="M50 35 L65 46 V72 L50 60 Z" fill="#FFF" opacity="0.9" />
+                </svg>
+                <div class="brand-text">
+                    <span class="brand-title">Rohit</span>
+                    <span class="brand-subtitle">Construction</span>
+                </div>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#calculator" class="nav-link">Cost Calculator</a>
+                <a href="#contact" class="nav-link">Contact</a>
+
+                <!-- MOBILE DRAWER CTA BUTTONS -->
+                <div class="mobile-drawer-cta">
+                    <a href="tel:+919348672445" class="phone-link">
+                        <i class="fa-solid fa-phone"></i> +91 9348672445
+                    </a>
+                    <a href="https://wa.me/919348672445?text=Hello%20Rohit%20Construction,%20I%20would%20like%20to%20get%20a%20quote%20for%20my%20project." target="_blank" class="btn btn-primary">
+                        <i class="fa-brands fa-whatsapp"></i> Get Quote
+                    </a>
+                </div>
+            </nav>
+
+            <div class="nav-cta">
+                <a href="tel:+919348672445" class="phone-link">
+                    <i class="fa-solid fa-phone"></i>
+                    +91 9348672445
+                </a>
+                <a href="https://wa.me/919348672445?text=Hello%20Rohit%20Construction,%20I%20would%20like%20to%20get%20a%20quote%20for%20my%20project." target="_blank" class="btn btn-primary">
+                    <i class="fa-brands fa-whatsapp"></i> Get Quote
+                </a>
+            </div>
+
+            <div class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="about">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-rating-badge">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <span class="rating-text">5.0 Star Rated (46 Verified Reviews)</span>
+                </div>
+
+                <h1 class="hero-title">Engineering Excellence. <span>Building Trust.</span></h1>
+                
+                <p class="hero-subtitle">
+                    Bhubaneswar’s premier general contractor & real estate developer. Delivering high-precision residential, commercial, and structural infrastructure with uncompromising quality.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        View Projects <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#calculator" class="btn btn-outline">
+                        Estimate Construction Cost
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS SECTION -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number"><span class="counter" data-target="15">0</span>+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number"><span class="counter" data-target="120">0</span>+</div>
+                    <div class="stat-label">Projects Completed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number"><span class="counter" data-target="100">0</span>%</div>
+                    <div class="stat-label">Safety Record</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number"><span class="counter" data-target="5">0</span>.0</div>
+                    <div class="stat-label">Client Rating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="section-padding" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="tagline">Our Core Expertise</span>
+                <h2 class="section-title">Turnkey Construction & Real Estate Solutions</h2>
+            </div>
+
+            <div class="services-grid">
+                <div class="glass-card service-card">
+                    <div class="service-icon"><i class="fa-solid fa-house-chimney"></i></div>
+                    <h3 class="service-title">Residential Construction</h3>
+                    <p class="service-desc">Luxury villas, duplexes, and multi-family apartments built with precision architectural engineering and structural integrity.</p>
+                    <a onclick="redirectToWhatsApp('Residential Construction')" class="service-link"><i class="fa-brands fa-whatsapp"></i> Consult Now <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+
+                <div class="glass-card service-card" id="service-commercial">
+                    <div class="service-icon"><i class="fa-solid fa-city"></i></div>
+                    <h3 class="service-title">Commercial Real Estate</h3>
+                    <p class="service-desc">State-of-the-art office spaces, retail complexes, and commercial hubs engineered for maximum operational efficiency.</p>
+                    <a onclick="redirectToWhatsApp('Commercial Real Estate')" class="service-link"><i class="fa-brands fa-whatsapp"></i> Consult Now <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+
+                <div class="glass-card service-card" id="service-structural">
+                    <div class="service-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+                    <h3 class="service-title">Architectural Planning</h3>
+                    <p class="service-desc">3D visualization, structural blueprint designing, smart layout optimizations, and complete local authority approvals.</p>
+                    <a onclick="redirectToWhatsApp('Architectural Planning')" class="service-link"><i class="fa-brands fa-whatsapp"></i> Consult Now <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+
+                <div class="glass-card service-card" id="service-turnkey">
+                    <div class="service-icon"><i class="fa-solid fa-helmet-safety"></i></div>
+                    <h3 class="service-title">General Contracting</h3>
+                    <p class="service-desc">End-to-end project execution, rigorous quality control, timeline management, and structural material procurement.</p>
+                    <a onclick="redirectToWhatsApp('General Contracting')" class="service-link"><i class="fa-brands fa-whatsapp"></i> Consult Now <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+
+                <div class="glass-card service-card" id="service-interior">
+                    <div class="service-icon"><i class="fa-solid fa-paint-roller"></i></div>
+                    <h3 class="service-title">Interior & Renovation</h3>
+                    <p class="service-desc">Premium interior fit-outs, space remodeling, structural reinforcement, and high-end modern architectural finishes.</p>
+                    <a onclick="redirectToWhatsApp('Interior %26 Renovation')" class="service-link"><i class="fa-brands fa-whatsapp"></i> Consult Now <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+
+                <div class="glass-card service-card">
+                    <div class="service-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+                    <h3 class="service-title">Property Legal & Vastu</h3>
+                    <p class="service-desc">Complete legal documentation verification, boundary demarcation, and Vastu-compliant architectural planning.</p>
+                    <a onclick="redirectToWhatsApp('Property Legal %26 Vastu')" class="service-link"><i class="fa-brands fa-whatsapp"></i> Consult Now <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS / PORTFOLIO SECTION -->
+    <section class="section-padding" id="projects" style="background-color: rgba(28, 31, 34, 0.3);">
+        <div class="container">
+            <div class="section-header">
+                <span class="tagline">Featured Portfolio</span>
+                <h2 class="section-title">Built To Stand The Test Of Time</h2>
+            </div>
+
+            <div class="portfolio-tabs">
+                <button class="tab-btn active" onclick="filterProjects('all', event)">All Projects</button>
+                <button class="tab-btn" onclick="filterProjects('residential', event)">Residential</button>
+                <button class="tab-btn" onclick="filterProjects('commercial', event)">Commercial</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="project-card" data-category="residential">
+                    <img src="project-1.png" alt="Residential Construction Project 1" class="project-img">
+                    <div class="project-overlay">
+                        <span class="project-category">Residential</span>
+                        <h3 class="project-title">Modern Residential Villa</h3>
+                        <div class="project-location"><i class="fa-solid fa-location-dot"></i> Bhubaneswar, Odisha</div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="residential">
+                    <img src="project-2.png" alt="Residential Construction Project 2" class="project-img">
+                    <div class="project-overlay">
+                        <span class="project-category">Residential</span>
+                        <h3 class="project-title">Contemporary Family Home</h3>
+                        <div class="project-location"><i class="fa-solid fa-location-dot"></i> Bhubaneswar, Odisha</div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="residential">
+                    <img src="project-3.png" alt="Residential Construction Project 3" class="project-img">
+                    <div class="project-overlay">
+                        <span class="project-category">Residential</span>
+                        <h3 class="project-title">Luxury Modern Residence</h3>
+                        <div class="project-location"><i class="fa-solid fa-location-dot"></i> Bhubaneswar, Odisha</div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="residential">
+                    <img src="project-4.png" alt="Residential Construction Project 4" class="project-img">
+                    <div class="project-overlay">
+                        <span class="project-category">Residential</span>
+                        <h3 class="project-title">Premium Independent House</h3>
+                        <div class="project-location"><i class="fa-solid fa-location-dot"></i> Bhubaneswar, Odisha</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COST CALCULATOR SECTION -->
+    <section class="section-padding" id="calculator">
+        <div class="container">
+            <div class="calculator-wrapper">
+                <div>
+                    <span class="tagline">Instant Estimator</span>
+                    <h2 class="section-title" style="margin-bottom: 20px;">Calculate Your Construction Cost</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 30px;">Get a quick transparent estimate for your proposed residential or commercial building project in Bhubaneswar.</p>
+
+                    <form class="calc-form" oninput="calculateCost()">
+                        <div class="form-group">
+                            <label for="builtArea">Total Area (Sq. Ft.)</label>
+                            <input type="number" id="builtArea" class="form-control" value="1500" min="200" step="50" inputmode="numeric">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="qualityGrade">Quality & Material Grade</label>
+                            <select id="qualityGrade" class="form-control">
+                                <option value="1700">Standard Grade (₹1,700 / Sq. Ft.)</option>
+                                <option value="2100" selected>Premium Grade (₹2,100 / Sq. Ft.)</option>
+                                <option value="2700">Luxury / Architectural (₹2,700 / Sq. Ft.)</option>
+                            </select>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="calc-result-box">
+                    <div class="calc-result-title">Estimated Investment</div>
+                    <div class="calc-result-price" id="calcPrice">₹31,50,000</div>
+                    <p class="calc-disclaimer">*Estimated cost includes structural materials, labor, basic finishing, and engineering supervision. Final pricing depends on exact blueprint specifications.</p>
+                    <a onclick="redirectBOQToWhatsApp()" class="btn btn-primary" style="margin-top: 24px; width: 100%;">
+                        <i class="fa-brands fa-whatsapp"></i> Request Detailed BOQ
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEWS & TESTIMONIALS SECTION -->
+    <section class="section-padding" id="reviews" style="background-color: rgba(28, 31, 34, 0.3);">
+        <div class="container">
+            <div class="section-header">
+                <span class="tagline">Client Feedback</span>
+                <h2 class="section-title">Trusted By 46+ Satisfied Home & Business Owners</h2>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="glass-card review-card">
+                    <div>
+                        <div class="review-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"Rohit Construction built our duplex in Rasulgarh. Their transparency regarding material quality and strict deadline adherence is remarkable."</p>
+                    </div>
+                    <div class="review-author">
+                        <div class="author-avatar">SK</div>
+                        <div class="author-info">
+                            <h4>Soumya Ranjan Mohanty</h4>
+                            <p>Homeowner, Rasulgarh</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card review-card">
+                    <div>
+                        <div class="review-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"Outstanding structural engineering work for our corporate office fitout. Reliable team, top-tier execution, and clear communication throughout."</p>
+                    </div>
+                    <div class="review-author">
+                        <div class="author-avatar">RP</div>
+                        <div class="author-info">
+                            <h4>Rajesh Pattnaik</h4>
+                            <p>Commercial Client</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card review-card">
+                    <div>
+                        <div class="review-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"5-star service! They handled everything from 3D plan approval to final turnkey key handover without any hassle. Highly recommended in Bhubaneswar!"</p>
+                    </div>
+                    <div class="review-author">
+                        <div class="author-avatar">AD</div>
+                        <div class="author-info">
+                            <h4>Ananya Das</h4>
+                            <p>Property Owner</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT & MAP SECTION -->
+    <section class="section-padding" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div>
+                    <span class="tagline">Get In Touch</span>
+                    <h2 class="section-title">Start Building Your Dream Project</h2>
+
+                    <div class="contact-info-list">
+                        <div class="contact-info-item">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-details">
+                                <h4>Phone & WhatsApp</h4>
+                                <p><a href="tel:+919348672445">+91 9348672445</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-details">
+                                <h4>Office Address</h4>
+                                <p>195, Road No. 8, Lane No. 10, Jagannath Nagar, Rasulgarh, Bhubaneswar, Odisha – 751025, India</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+                            <div class="contact-details">
+                                <h4>Working Hours</h4>
+                                <p>Monday – Saturday: 09:00 AM – 07:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="map-container">
+                        <iframe 
+                            src="https://maps.google.com/maps?q=195,%20Road%20No.%208,%20Rasulgarh,%20Bhubaneswar,%20Odisha%20751025&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="glass-card" style="padding: 30px;">
+                    <h3 style="font-size: 1.5rem; margin-bottom: 24px;">Send Direct Message</h3>
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)" style="display: flex; flex-direction: column; gap: 20px;">
+                        <div class="form-group">
+                            <label>Your Name</label>
+                            <input type="text" id="custName" class="form-control" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" id="custPhone" class="form-control" placeholder="+91 00000 00000" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Project Type</label>
+                            <select id="custProjectType" class="form-control">
+                                <option>Residential Construction</option>
+                                <option>Commercial Real Estate</option>
+                                <option>Architectural Design / 3D</option>
+                                <option>Renovation / Fitout</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Message / Requirements</label>
+                            <textarea id="custMsg" class="form-control" rows="4" placeholder="Tell us about plot size, location, timeline..." style="resize: none;"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            <i class="fa-brands fa-whatsapp"></i> Submit Request
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#about" class="brand-logo">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <polygon points="50,5 90,27 90,73 50,95 10,73 10,27" stroke="url(#primaryGradient)" stroke-width="4" fill="url(#darkAcc)" />
+                            <path d="M50 20 L75 38 V78 L50 60 Z" fill="url(#primaryGradient)" />
+                            <path d="M50 20 L25 38 V78 L50 60 Z" fill="#E87524" opacity="0.8" />
+                            <path d="M50 35 L65 46 V72 L50 60 Z" fill="#FFF" opacity="0.9" />
+                        </svg>
+                        <div class="brand-text">
+                            <span class="brand-title">Rohit</span>
+                            <span class="brand-subtitle">Construction</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">Building structural excellence and high-value real estate projects across Bhubaneswar and Odisha with uncompromising quality and transparency.</p>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Navigation</h4>
+                    <div class="footer-links">
+                        <a href="#about">About Us</a>
+                        <a href="#services">Our Services</a>
+                        <a href="#projects">Project Portfolio</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Services</h4>
+                    <div class="footer-links">
+                        <a href="#service-turnkey">Turnkey Building</a>
+                        <a href="#service-commercial">Commercial Hubs</a>
+                        <a href="#service-structural">Structural Design</a>
+                        <a href="#service-interior">Interior Planning</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Office Location</h4>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">
+                        195, Road No. 8, Lane No. 10,<br>
+                        Jagannath Nagar, Rasulgarh,<br>
+                        Bhubaneswar, Odisha – 751025
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Rohit Construction. All Rights Reserved.</p>
+                <p>Designed for Premium Structural Standards</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        const phoneNum = "919348672445";
+
+        function redirectToWhatsApp(serviceName) {
+            const message = encodeURIComponent(`Hello Rohit Construction, I am interested in consulting regarding: ${serviceName}. Please provide more details.`);
+            window.open(`https://wa.me/${phoneNum}?text=${message}`, '_blank');
+        }
+
+        function redirectBOQToWhatsApp() {
+            const area = document.getElementById('builtArea').value || '1500';
+            const rateSelect = document.getElementById('qualityGrade');
+            const rateText = rateSelect.options[rateSelect.selectedIndex].text;
+            const price = document.getElementById('calcPrice').innerText;
+
+            const message = encodeURIComponent(`Hello Rohit Construction, I need a detailed BOQ estimate for my project.\n\nProject Details:\n- Total Built Area: ${area} Sq. Ft.\n- Material Grade: ${rateText}\n- Estimated Cost: ${price}`);
+            window.open(`https://wa.me/${phoneNum}?text=${message}`, '_blank');
+        }
+
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('custName').value;
+            const phone = document.getElementById('custPhone').value;
+            const projectType = document.getElementById('custProjectType').value;
+            const msg = document.getElementById('custMsg').value;
+
+            const message = encodeURIComponent(`Hello Rohit Construction, I have submitted a new query from your website:\n\n- Name: ${name}\n- Phone: ${phone}\n- Project Type: ${projectType}\n- Message: ${msg}`);
+            window.open(`https://wa.me/${phoneNum}?text=${message}`, '_blank');
+            document.getElementById('contactForm').reset();
+        }
+
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (header) {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            }
+        });
+
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        const navOverlay = document.getElementById('navOverlay');
+
+        if (mobileMenuBtn) {
+            mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+        }
+
+        if (navOverlay) {
+            navOverlay.addEventListener('click', closeMobileMenu);
+        }
+
+        function toggleMobileMenu() {
+            if (!navLinks) return;
+            const isOpen = navLinks.classList.contains('active');
+            if (isOpen) {
+                closeMobileMenu();
+            } else {
+                navLinks.classList.add('active');
+                if (navOverlay) navOverlay.classList.add('active');
+                document.body.classList.add('menu-open');
+                if (mobileMenuBtn && mobileMenuBtn.querySelector('i')) {
+                    mobileMenuBtn.querySelector('i').className = 'fa-solid fa-xmark';
+                }
+            }
+        }
+
+        function closeMobileMenu() {
+            if (navLinks && navLinks.classList.contains('active')) {
+                navLinks.classList.remove('active');
+                if (navOverlay) navOverlay.classList.remove('active');
+                document.body.classList.remove('menu-open');
+                if (mobileMenuBtn && mobileMenuBtn.querySelector('i')) {
+                    mobileMenuBtn.querySelector('i').className = 'fa-solid fa-bars';
+                }
+            }
+        }
+
+        // SMOOTH SCROLLING ENGINE FOR ALL INTERNAL LINKS
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    e.preventDefault();
+                    
+                    closeMobileMenu();
+
+                    const headerOffset = 80;
+                    const elementPosition = targetElement.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        const sections = document.querySelectorAll('section[id]');
+        const navItems = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 120;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navItems.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        function calculateCost() {
+            const areaInput = document.getElementById('builtArea');
+            const rateInput = document.getElementById('qualityGrade');
+            const priceDisplay = document.getElementById('calcPrice');
+            
+            if (!areaInput || !rateInput || !priceDisplay) return;
+
+            let area = parseFloat(areaInput.value);
+            let rate = parseFloat(rateInput.value);
+
+            if (isNaN(area) || area < 0) area = 0;
+            if (isNaN(rate) || rate < 0) rate = 0;
+
+            const total = Math.round(area * rate);
+            priceDisplay.innerText = '₹' + total.toLocaleString('en-IN');
+        }
+
+        window.addEventListener('DOMContentLoaded', calculateCost);
+
+        function filterProjects(category, e) {
+            const cards = document.querySelectorAll('.project-card');
+            const btns = document.querySelectorAll('.tab-btn');
+
+            btns.forEach(btn => btn.classList.remove('active'));
+            if (e && e.target) {
+                e.target.classList.add('active');
+            }
+
+            cards.forEach(card => {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        const counters = document.querySelectorAll('.counter');
+        let animated = false;
+
+        function runCounters() {
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                let count = 0;
+                const speed = Math.max(1, target / 40);
+
+                const updateCount = () => {
+                    count += speed;
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count);
+                        setTimeout(updateCount, 30);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                updateCount();
+            });
+        }
+
+        const statsSection = document.querySelector('.stats-section');
+        if (statsSection) {
+            const observer = new IntersectionObserver((entries) => {
+                if (entries[0].isIntersecting && !animated) {
+                    animated = true;
+                    runCounters();
+                }
+            }, { threshold: 0.3 });
+            observer.observe(statsSection);
+        }
+    </script>
+</body>
+</html>
